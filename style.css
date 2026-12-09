@@ -482,3 +482,102 @@ footer a {
     gap: 12px;
   }
 }
+
+#sedes {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 48px 0 0;
+}
+
+#sedes-cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#sedes-cabecalho h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+#sedes-cabecalho p {
+  font-size: 18px;
+  color: #444444;
+}
+
+#sedes-grade {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card-sede {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid #BDBDBD;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-sede-foto {
+  position: relative;
+  flex: none;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #F2F2F2;
+  border-bottom: 1px solid #BDBDBD;
+}
+
+.card-sede-foto img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-sede-texto {
+  padding: 18px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-sede-texto h3 {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.card-sede-texto p {
+  color: #444444;
+  font-size: 15px;
+}
+
+.card-sede-texto p:last-child {
+  margin-top: 2px;
+  font-size: 14px;
+  color: #555555;
+}
+
+@media (max-width: 960px) {
+  #sedes-grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  #sedes {
+    padding-top: 32px;
+  }
+
+  #sedes-cabecalho h1 {
+    font-size: 36px;
+  }
+
+  #sedes-grade {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
