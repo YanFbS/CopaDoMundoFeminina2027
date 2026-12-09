@@ -283,3 +283,202 @@ footer a {
     font-size: 28px;
   }
 }
+
+#jogos {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 42px;
+  align-items: start;
+  padding: 48px 0 0;
+}
+
+#jogos-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#jogos-cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#jogos-cabecalho h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+#jogos-cabecalho p {
+  font-size: 18px;
+  color: #444444;
+}
+
+#jogos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-jogo {
+  border: 1px solid #BDBDBD;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.card-jogo-data {
+  flex: none;
+  width: 112px;
+  padding: 12px 8px;
+  background: #F2F2F2;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.card-jogo-data span:first-child {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.card-jogo-data span:last-child {
+  font-size: 15px;
+  color: #444444;
+}
+
+.card-jogo-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-jogo-texto h3 {
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.card-jogo-texto p {
+  color: #444444;
+}
+
+#palpite {
+  background: #F2F2F2;
+  border-radius: 14px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+#palpite h2 {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+#palpite h2 + p {
+  margin-top: -14px;
+  color: #444444;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-weight: 600;
+}
+
+.campo input {
+  font: inherit;
+  width: 100%;
+  padding: 12px 14px;
+  background: #FFFFFF;
+  border: 1px solid #555555;
+  border-radius: 8px;
+}
+
+.campo input:focus-visible,
+#palpite-enviar:focus-visible {
+  outline: 3px solid #1F1F1F;
+  outline-offset: 2px;
+}
+
+.palpite-jogo {
+  position: relative;
+  margin-top: 6px;
+  padding: 24px 18px 18px;
+  border: 1px solid #BDBDBD;
+  border-radius: 10px;
+}
+
+.palpite-jogo h3 {
+  position: absolute;
+  top: -13px;
+  left: 14px;
+  padding: 0 8px;
+  background: #F2F2F2;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.palpite-gols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.palpite-jogo .campo label {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+#palpite-enviar {
+  align-self: flex-start;
+  font: inherit;
+  font-weight: 600;
+  border: 0;
+  cursor: pointer;
+}
+
+#palpite-enviar:hover {
+  background: #000000;
+}
+
+@media (max-width: 900px) {
+  #jogos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  #jogos-cabecalho h1 {
+    font-size: 36px;
+  }
+
+  .card-jogo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .card-jogo-data {
+    width: 112px;
+  }
+
+  #palpite {
+    padding: 24px 20px;
+  }
+
+  .palpite-gols {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
